@@ -21,9 +21,20 @@ lasige-repo/
 ├── requirements.txt
 ├── .gitignore
 ├── data/
-│   └── metadados.csv.example   # modelo: uma linha por sujeito (subject_id,height_m,tipo)
+│   ├── metadados.csv           # uma linha por sujeito (subject_id,height_m,tipo)
+│   └── metadados.csv.example   # modelo da mesma tabela
 ├── docs/
-│   └── ANALISE_SKDH_FREELIVING.md   # análise SKDH da marcha em vida livre (sujeito 30837)
+│   ├── ANALISE_SKDH_FREELIVING.md   # análise SKDH da marcha em vida livre (sujeito 30837)
+│   ├── ANALISE_SVM_PULSO_ESQ.md    # notas de análise SVM — pulso esquerdo
+│   ├── ANALISE_SVM_TRONCO.md       # notas de análise SVM — tronco
+│   ├── PROMPT_SVM.md               # prompt de análise diária de SVM
+│   └── PROPOSTA.md                 # proposta de estágio (ritmos circadianos em lares)
+├── resultados/                 # tabelas-resumo e conclusões geradas pelos scripts
+│   ├── CONCLUSAO_MARCHA.txt / auditoria_final.txt / conclusao_estatistica.txt
+│   ├── bouts_*.csv / metricas_diarias_*.csv / metricas_horarias_*.csv
+│   ├── multigait_*_agg.csv / skdh_*.csv / validacao_*.csv / relatorio_*.csv / resumo_final.csv
+│   ├── batch/_log_processamento.csv
+│   └── svm/resumo_svm_*.csv    # resumos horários de SVM (pulso esquerdo e tronco)
 └── scripts/
     ├── 00_exploracao.py            # exploração e caracterização dos dados de marcha (sujeito 30837)
     ├── 01_auditoria.py             # auditoria: filtro Butterworth 3 Hz, deteção de passos
@@ -78,8 +89,8 @@ Ordem sugerida: `00` → `01_pipeline_gait` → `02_*` / `03` → `05` → `06`
 ## Notas
 
 - A altura dos sujeitos está fixada a 1,70 m nos scripts 06 e 07 como valor
-  provisório — ajustar com os valores reais antes de interpretar as métricas
-  espaciais (comprimento de passada, velocidade).
+  provisório — os valores reais estão em `data/metadados.csv`
+  (262: 1,68 m; 2357: 1,72 m; 30837: 1,70 m).
 - O leitor de `.cwa` do script 07 é feito em Python puro porque o `ReadCwa`
   da SKDH é incompatível com Python 3.14.
 - Os scripts `svm/analise_svm*.py` são os primeiros scripts do projeto e
@@ -92,6 +103,11 @@ Ordem sugerida: `00` → `01_pipeline_gait` → `02_*` / `03` → `05` → `06`
 
 ## Resultados
 
-Os resultados gerados pelos scripts (figuras e tabelas-resumo) estão na Drive
-do LASIGE, em `Projeto_Marcha/resultados/`. A análise escrita da marcha em
-vida livre está em `docs/ANALISE_SKDH_FREELIVING.md`.
+As tabelas-resumo e conclusões geradas pelos scripts estão neste repo, em
+`resultados/` — métricas diárias e horárias, bouts, agregados MultiGait e
+SKDH, validações e os resumos horários de SVM. São só agregados: não contêm
+dados brutos nem séries temporais por sujeito.
+
+A análise escrita da marcha em vida livre está em
+`docs/ANALISE_SKDH_FREELIVING.md`. As figuras geradas (`resultados/figuras/`
+na Drive) e os dados brutos ficam na Drive do LASIGE e não estão neste repo.

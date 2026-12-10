@@ -1,0 +1,6 @@
+ficheiro,estado,tipo,n_amostras,segundos,erro
+/Users/mariana/Desktop/everything/Projeto_Marcha/dados/clinical_assessment/262_trunk_clinical.cwa,ok,clinical,521280,1.3,
+/Users/mariana/Desktop/everything/Projeto_Marcha/dados/clinical_assessment/2357_trunk_clinical.cwa,ok,clinical,552000,1.4,
+/Users/mariana/Desktop/everything/Projeto_Marcha/dados/raw/30837_rightwrist_freeliving.resampled-004.csv,ok,freeliving,41795522,58.7,
+/Users/mariana/Desktop/everything/Projeto_Marcha/dados/raw/30837_leftwrist_freeliving.resampled-002.csv,ok,freeliving,44675037,62.4,
+/Users/mariana/Desktop/everything/Projeto_Marcha/dados/raw/30837_trunk-freeliving.resampled-003.csv,ok,freeliving,66407683,94.7,

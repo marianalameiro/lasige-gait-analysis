@@ -1,0 +1,9 @@
+--- RELATÓRIO DE INTERPRETAÇÃO BIOMECÂNICA ---
+
+1. RITMO GLOBAL (Tronco): 61.2 passos/min.
+2. SIMETRIA DOS BRAÇOS: 1.9% de diferença entre pulsos.
+
+3. NOTAS CLÍNICAS:
+- Marcha considerada simétrica dentro dos parâmetros normais.
+
+Dados processados com Filtro Butterworth de 3.0Hz.

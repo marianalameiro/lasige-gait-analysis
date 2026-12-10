@@ -1,0 +1,2 @@
+Estabilidade: 5.90%
+Simetria: 0.94

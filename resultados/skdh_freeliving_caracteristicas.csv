@@ -1,0 +1,2 @@
+n_dias,n_bouts,duracao_marcha_total_min,duracao_marcha_por_dia_min,passos_totais,passos_por_dia,bouts_por_dia,gait_speed_ponderada_mps,cadence_ponderada_spm,stride_length_ponderada_m,double_support_ponderado_s,harmonic_ratio_ponderado,assimetria_stride_time_abs_media_s
+6,312,74.1,12.4,7402,1233,52.0,1.106,110.7,1.197,0.297,2.195,0.0599

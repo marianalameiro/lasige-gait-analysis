@@ -1,11 +1,43 @@
 # Dados de doentes — nunca incluir no repo
 *.cwa
 *.wav
-*.csv
 *.zip
 dados/
-resultados/
 data/*.csv
+!data/metadados.csv.example
+!data/metadados.csv
+
+# CSVs: só as tabelas-resumo agregadas em resultados/ (ver lista abaixo).
+# Qualquer outro .csv (dados brutos, séries por sujeito, outputs por stride/bout)
+# continua bloqueado.
+*.csv
+!resultados/bouts_pulso_dir.csv
+!resultados/bouts_pulso_esq.csv
+!resultados/bouts_tronco.csv
+!resultados/metricas_diarias_pulso_dir.csv
+!resultados/metricas_diarias_pulso_esq.csv
+!resultados/metricas_diarias_tronco.csv
+!resultados/metricas_horarias_pulso_dir.csv
+!resultados/metricas_horarias_pulso_esq.csv
+!resultados/metricas_horarias_tronco.csv
+!resultados/multigait_left_agg.csv
+!resultados/multigait_right_agg.csv
+!resultados/relatorio_filtrado.csv
+!resultados/relatorio_final_completo.csv
+!resultados/resumo_final.csv
+!resultados/skdh_clinical_2357.csv
+!resultados/skdh_clinical_262.csv
+!resultados/skdh_dicionario_colunas.csv
+!resultados/skdh_freeliving_caracteristicas.csv
+!resultados/skdh_freeliving_distribuicao_bouts.csv
+!resultados/skdh_freeliving_por_dia.csv
+!resultados/skdh_sumario_estatistico.csv
+!resultados/validacao_comparacao_filtro.csv
+!resultados/validacao_resumo_metricas.csv
+!resultados/batch/_log_processamento.csv
+!resultados/svm/resumo_svm_pulso_esq.csv
+!resultados/svm/resumo_svm_tronco.csv
+!data/metadados.csv
 !data/metadados.csv.example
 
 # Python
