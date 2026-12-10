@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+matplotlib
+scikit-digital-health
+torch
+# MultiGait (instalar a partir do GitHub):
+# pip install git+https://github.com/DMegaritis/multigait.git
+# ElderNet: ver https://github.com/yonbrand/gait-quality

@@ -1,0 +1,23 @@
+# Dados de doentes — nunca incluir no repo
+*.cwa
+*.wav
+*.csv
+*.zip
+dados/
+resultados/
+data/*.csv
+!data/metadados.csv.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Saída de figuras e relatórios gerados localmente
+*.png
